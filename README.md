@@ -21,7 +21,7 @@ class Shoxjahon:
 
 ### 💼 Experience
 
-**Machine Learning Intern** · IT Park Uzbekistan · *May 2026 – Nov 2026*
+**Machine Learning Intern** · IT Park Uzbekistan · *May 2026 – Present*
 
 ### 🛠 Tech stack
 
